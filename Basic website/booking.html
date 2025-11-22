@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Online | 100SMILES Dental Care</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation (same as index) -->
+  <header class="navbar">
+      <div class="logo">100SMILES Dental Care</div>
+      <nav>
+          <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="Service.html">Services</a></li>
+              <li><a href="team.html">Our Team</a></li>
+              <li><a href="booking.html" class="active">Book Online</a></li>
+              <li><a href="contact.html">Contact</a></li>
+          </ul>
+      </nav>
+  </header>
+
+  <div class="container">
+    <h1 class="page-title">Book Your Dental Appointment</h1>
+
+    <section class="info-section">
+      <p>
+        Use the form below to request an appointment at 100SMILES Dental Care.
+        Book online and receive <strong>25% off your next visit*</strong>.
+      </p>
+      <p style="font-size:0.9rem; margin-top:5px;">*Offer available for patients who complete their booking online.</p>
+    </section>
+
+    <section>
+      <form id="bookingForm" novalidate>
+        <div class="form-row">
+          <label for="fullName">Full name<span aria-hidden="true">*</span></label>
+          <input type="text" id="fullName" name="fullName" required>
+          <small class="error-message" id="nameError"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email<span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" required>
+          <small class="error-message" id="emailError"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone<span aria-hidden="true">*</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="07 0000 0000" required>
+          <small class="error-message" id="phoneError"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="service">Service required<span aria-hidden="true">*</span></label>
+          <select id="service" name="service" required>
+            <option value="">-- Please select --</option>
+            <option>Regular Check-up</option>
+            <option>Dental Implants</option>
+            <option>Orthodontics</option>
+            <option>Cosmetic Dentistry</option>
+            <option>Emergency Care</option>
+          </select>
+          <small class="error-message" id="serviceError"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="preferredDate">Preferred date<span aria-hidden="true">*</span></label>
+          <input type="date" id="preferredDate" name="preferredDate" required>
+          <small class="error-message" id="dateError"></small>
+        </div>
+
+        <fieldset class="form-row">
+          <legend>Are you a new or existing patient?<span aria-hidden="true">*</span></legend>
+          <label><input type="radio" name="patientType" value="new" required> New patient</label>
+          <label><input type="radio" name="patientType" value="existing"> Existing patient</label>
+          <small class="error-message" id="patientError"></small>
+        </fieldset>
+
+        <div class="form-row">
+          <label for="notes">Additional notes</label>
+          <textarea id="notes" name="notes" rows="4"
+            placeholder="Tell us anything we should know about your dental needs."></textarea>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <input type="checkbox" id="terms" name="terms" required>
+            I confirm that the information provided is correct.
+          </label>
+          <small class="error-message" id="termsError"></small>
+        </div>
+
+        <button type="submit" class="cta-button">Submit Booking Request</button>
+        <p id="formSuccess" class="success-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+      <p>&copy; 2025 100SMILES Dental Care. All rights reserved.</p>
+      <p>33 Fantail Street, Razole, Queensland | Phone: 07 5000 5599 |
+          <a href="mailto:admin@100smilesdentalcare.com.au">Email Us</a>
+      </p>
+  </footer>
+
+  <script src="scripts/booking-validation.js"></script>
+</body>
+</html>
